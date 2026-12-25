@@ -807,7 +807,7 @@ textarea {
 }
 .cert-image {
   background: #f1f2f5;
-  min-height: 180px;
+  min-height: 150px;
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -1229,5 +1229,95 @@ textarea {
   .reveal {
     opacity: 1;
     transform: none;
+  }
+}
+
+/* Journey section */
+.stats-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+.stat-card strong {
+  color: var(--text);
+}
+.stat-card:hover {
+  transform: translateY(-3px);
+}
+.timeline {
+  max-width: none;
+  margin: 0;
+  border: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.timeline-item {
+  padding: 0;
+  display: flex;
+}
+.timeline-marker {
+  display: none;
+}
+.timeline-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border-top: 3px solid var(--accent);
+  transition:
+    transform 0.25s,
+    border-color 0.25s;
+}
+.timeline-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+.timeline-card > p:not(.company-name) {
+  font-size: 14px;
+}
+.timeline-card .text-link {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* Certifications section */
+.cert-card {
+  display: flex;
+  flex-direction: column;
+}
+.cert-image {
+  aspect-ratio: 4 / 3;
+  min-height: 0;
+  padding: 14px;
+  background: #eef0f4;
+}
+.cert-image img {
+  object-fit: contain;
+  min-height: 0;
+  transition: transform 0.4s;
+}
+.cert-card:hover .cert-image img {
+  transform: scale(1.03);
+}
+.cert-content {
+  padding: 22px 24px;
+  border-top: 1px solid var(--line);
+}
+.cert-content h3 {
+  font-size: 20px;
+}
+.cert-content p:not(.mini-label) {
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .timeline {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  .cert-content h3 {
+    font-size: 17px;
   }
 }
