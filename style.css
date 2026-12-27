@@ -794,11 +794,12 @@ textarea {
 }
 .cert-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
 .cert-card {
   display: grid;
+  width : 400px;
   grid-template-columns: 160px 1fr;
   overflow: hidden;
   transition:
@@ -807,7 +808,7 @@ textarea {
 }
 .cert-image {
   background: #f1f2f5;
-  min-height: 150px;
+  height: 300px;
   display: grid;
   place-items: center;
   overflow: hidden;
