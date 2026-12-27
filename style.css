@@ -1282,6 +1282,8 @@ textarea {
 /* Certifications section */
 .cert-card {
   display: flex;
+  height: auto;
+  width: auto;
   flex-direction: column;
 }
 .cert-image {
